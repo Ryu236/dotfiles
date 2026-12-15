@@ -28,4 +28,6 @@ rex.bind("repeat/shift+l", "pane.resize", { amount = 5, direction = "right" })
 rex.bind("ctrl+space>shift+5", "pane.split", { direction = "right" })
 rex.bind("ctrl+space>shift+'", "pane.split", { direction = "down" })
 
+rex.bind("ctrl+space>z", "pane.zoom")
+
 rex.bind("cmd+p", "client.palette.toggle")
