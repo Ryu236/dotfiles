@@ -97,3 +97,16 @@ zinit load agkozak/zsh-z
 # bun completions
 [ -s "$HOME/.bun/_bun" ] && . "$HOME/.bun/_bun"
 export PATH="$HOME/.local/bin:$PATH"
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/ryu/.local/bin:$PATH"
+
+# >>> grok installer >>>
+export PATH="$HOME/.grok/bin:$PATH"
+fpath=(~/.grok/completions/zsh $fpath)
+autoload -Uz compinit && compinit -C
+# <<< grok installer <<<
+
+# Mise configuration
+eval "$(~/.local/bin/mise activate zsh)"
