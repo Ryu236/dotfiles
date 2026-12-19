@@ -206,13 +206,18 @@ require('lazy').setup({
   },
 
   {
-    'norcalli/nvim-colorizer.lua',
+    "catgoose/nvim-colorizer.lua",
+    event = "BufReadPre",
+    opts = {},
     config = function()
       vim.o.termguicolors = true
       require('colorizer').setup {
-        user_default_options = {
+        options = {
           mode = 'background', -- or 'foreground'
-          names = false, -- show color names
+          names = false,       -- show color names
+          parsers = {
+            tailwind = { enable = true, lsp = true },
+          },
         },
       }
     end,
